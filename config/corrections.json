@@ -1,0 +1,269 @@
+{
+  "rules": [
+    {
+      "id": "isme-to-ismp",
+      "type": "glossary",
+      "find": "ISME",
+      "replace": "ISMP",
+      "whole_word": false,
+      "case_sensitive": true,
+      "enabled": true
+    },
+    {
+      "id": "ismb-to-ismp",
+      "type": "glossary",
+      "find": "ISMB",
+      "replace": "ISMP",
+      "whole_word": false,
+      "case_sensitive": true,
+      "enabled": true
+    },
+    {
+      "id": "kmlcl-to-kmitl",
+      "type": "glossary",
+      "find": "KMLCL",
+      "replace": "KMITL",
+      "whole_word": true,
+      "case_sensitive": true,
+      "enabled": true
+    },
+    {
+      "id": "bible-cam",
+      "type": "regex",
+      "pattern": "\\bBible cam\\b",
+      "replace": "Bible camp",
+      "flags": [],
+      "enabled": true
+    },
+    {
+      "id": "bible-cams",
+      "type": "regex",
+      "pattern": "\\bBible cams\\b",
+      "replace": "Bible camps",
+      "flags": [],
+      "enabled": true
+    },
+    {
+      "id": "limited-ties",
+      "type": "regex",
+      "pattern": "\\blimited ties\\b",
+      "replace": "limited time",
+      "flags": ["IGNORECASE"],
+      "enabled": true
+    },
+    {
+      "id": "tie-limit",
+      "type": "regex",
+      "pattern": "\\btie limit\\b",
+      "replace": "time limit",
+      "flags": ["IGNORECASE"],
+      "enabled": true
+    },
+    {
+      "id": "other-ties",
+      "type": "regex",
+      "pattern": "\\bthe other ties\\b",
+      "replace": "the other times",
+      "flags": ["IGNORECASE"],
+      "enabled": true
+    },
+    {
+      "id": "matters-to-mentors",
+      "type": "context",
+      "find": "matters",
+      "replace": "mentors",
+      "whole_word": true,
+      "window": 40,
+      "near": ["ISMP", "ISMB", "devotion", "guidance", "human"],
+      "enabled": true
+    },
+    {
+      "id": "art-church-network",
+      "type": "glossary",
+      "find": "Art Church Network",
+      "replace": "our church network",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "sam-care-university",
+      "type": "glossary",
+      "find": "Sam care University",
+      "replace": "CMKL University",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "sam-care-to-cmkl",
+      "type": "glossary",
+      "find": "Sam care",
+      "replace": "CMKL",
+      "whole_word": true,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "shaiminka-to-shine-minkha",
+      "type": "glossary",
+      "find": "Shaiminka",
+      "replace": "Shine Minkha",
+      "whole_word": true,
+      "case_sensitive": true,
+      "enabled": true
+    },
+    {
+      "id": "renfrew-university",
+      "type": "glossary",
+      "find": "Renfrew University",
+      "replace": "Rangsit University",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "alice-to-eliz",
+      "type": "glossary",
+      "find": "Alice",
+      "replace": "Eliz",
+      "whole_word": true,
+      "case_sensitive": true,
+      "enabled": true
+    },
+    {
+      "id": "chachi-bidi-to-chatgpt",
+      "type": "glossary",
+      "find": "Chachi Bidi",
+      "replace": "ChatGPT",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "raf-to-rif",
+      "type": "glossary",
+      "find": "RAF",
+      "replace": "RIF",
+      "whole_word": true,
+      "case_sensitive": true,
+      "enabled": true
+    },
+    {
+      "id": "piu-to-phyu",
+      "type": "glossary",
+      "find": "Piu",
+      "replace": "Phyu",
+      "whole_word": true,
+      "case_sensitive": true,
+      "enabled": true
+    },
+    {
+      "id": "rangasit-university",
+      "type": "glossary",
+      "find": "Rangasit University",
+      "replace": "Rangsit University",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "rangasit-to-rangsit",
+      "type": "glossary",
+      "find": "Rangasit",
+      "replace": "Rangsit",
+      "whole_word": true,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "lost-ship-to-sheep",
+      "type": "glossary",
+      "find": "lost ship",
+      "replace": "lost sheep",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "weak-ship-to-sheep",
+      "type": "glossary",
+      "find": "weak ship",
+      "replace": "weak sheep",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "cybership-to-worship",
+      "type": "regex",
+      "pattern": "\\bcybership\\b",
+      "replace": "worship",
+      "flags": ["IGNORECASE"],
+      "enabled": true
+    },
+    {
+      "id": "malformed-sound-effect",
+      "type": "glossary",
+      "find": "sound effect]",
+      "replace": "[sound effect]",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "warming-and-welcoming",
+      "type": "glossary",
+      "find": "warming and welcoming",
+      "replace": "warm and welcoming",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "be-safe-to-saved",
+      "type": "context",
+      "find": "be safe",
+      "replace": "be saved",
+      "whole_word": false,
+      "window": 120,
+      "near": ["Jesus", "sinner", "sins", "died for", "gospel", "save me"],
+      "enabled": true
+    },
+    {
+      "id": "he-has-took",
+      "type": "regex",
+      "pattern": "\\bhe has took\\b",
+      "replace": "you have taken",
+      "flags": ["IGNORECASE"],
+      "enabled": true
+    },
+    {
+      "id": "think-with-and",
+      "type": "glossary",
+      "find": "think with and",
+      "replace": "think of",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "bar-back-to-bible-camp",
+      "type": "glossary",
+      "find": "bar back",
+      "replace": "Bible Camp",
+      "whole_word": false,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "gonyan-to-goh-nyan",
+      "type": "glossary",
+      "find": "Gonyan",
+      "replace": "Goh Nyan",
+      "whole_word": true,
+      "case_sensitive": true,
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Sample review script
+
+* Hello, this is a synthetic test cue.

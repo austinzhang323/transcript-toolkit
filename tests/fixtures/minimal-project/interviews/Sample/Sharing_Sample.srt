@@ -1,0 +1,11 @@
+1
+00:00:01,000 --> 00:00:04,000
+Hello, this is a synthetic test cue.
+
+2
+00:00:05,000 --> 00:00:08,000
+ACME makes widgets for testing.
+
+3
+00:00:09,000 --> 00:00:12,000
+teh quick brown fox jumps over.

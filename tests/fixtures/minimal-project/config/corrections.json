@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "id": "test-typo",
+      "type": "glossary",
+      "find": "teh",
+      "replace": "the",
+      "whole_word": true,
+      "case_sensitive": false,
+      "enabled": true
+    },
+    {
+      "id": "test-acronym",
+      "type": "glossary",
+      "find": "ACME",
+      "replace": "ACME Corp",
+      "whole_word": true,
+      "case_sensitive": true,
+      "enabled": true
+    }
+  ]
+}

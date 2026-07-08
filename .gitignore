@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / frontend
+web/frontend/node_modules/
+web/frontend/dist/
+
+# Build / OS / IDE
+build/
+dist/
+.DS_Store
+.cursor/
+playwright-report/
+test-results/
+e2e/node_modules/
+
+# Local interview data (privacy)
+*.srt
+!tests/fixtures/**/*.srt
+
+interviews/**
+!interviews/**/
+!interviews/**/.gitkeep
+!interviews/README.md
+
+local/
+review-scripts/
+!tests/fixtures/**/review-scripts/
+!tests/fixtures/**/review-scripts/**
+reports/
+
+# Generated sidecars (same content as SRTs)
+interviews/**/*.txt
+interviews/**/*.corrected.*
+interviews/**/*.kept.*
+interviews/**/*.cut-report.*
+interviews/**/*.speed*.srt
+
+# Generated outputs in test fixtures (keep only source .srt)
+tests/fixtures/**/interviews/**/*.txt
+tests/fixtures/**/interviews/**/*.corrected.*
+tests/fixtures/**/interviews/**/*.kept.*
+tests/fixtures/**/interviews/**/*.cut-report.*
+tests/fixtures/**/interviews/**/*.speed*.srt
